@@ -6,7 +6,7 @@
 
 **🔗 [운영 사이트 wafers.site(운영 종료)](https://wafers.site)** · **[온라인 체험판 (48시간 실측 구간 재생)](https://posco-knda-da3-wafers.github.io/wafers-dashboard/login.html)**
 
-## ✅해결하려는 문제
+## 🎯해결하려는 문제
 
 - 이온밀 식각 장비의 **FlowCool 냉각 시스템 고장**(저압 `pressure_low`, 누출 `leak`)은 갑자기 멈춰 웨이퍼 손실과 비계획 정지로 이어집니다.
 - `WAFERS`는 장비 센서와 운전 이력을 기반으로 고장을 미리 알리고, 현장에서 **`언제·어디를`** 점검해야 하는지 알려 줍니다.
